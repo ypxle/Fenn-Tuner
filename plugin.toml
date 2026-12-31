@@ -1,9 +1,9 @@
-id          = "metronome"
-name        = "Metronome"
-icon        = "metronome"
+id          = "instrument-tuner"
+name        = "Instrument Tuner"
+icon        = "guitar"
 size        = "wide"
 mode        = "live"
 run         = ["python", "main.py"]
 page_size   = [568, 330]
-description = "Metronome with tap tempo, time signatures, subdivisions, 5/8 and 7/8, swing, 3:2, count-in and saved songs."
-version     = "1.24.0"
+description = "Gentle reference tones to tune guitar, bass, ukulele and violin by ear."
+version     = "1.8.0"

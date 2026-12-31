@@ -1,15 +1,22 @@
-# Metronome for Fenn
+# Instrument Tuner
 
-30–300 BPM, tap tempo, 1–7 beats per bar, quarter/eighth/triplet/16th clicks,
-accent on beat one, volume, ring color, three bar styles (Wave, Flow, Pop). Start and stop from the tile or the page.
+Plays reference tones so you can tune by ear (it does not listen to the microphone).
+Guitar, Drop D, half step down, bass, ukulele, violin and all twelve notes.
+A drawing of the strings shows which one is sounding; click a string to hear it.
+Tone: Pluck, Soft or Warm. Volume, A4 from 430 to 450 Hz (double-click the "A4" label to reset to 440), automatic stop.
 
-Keys on the open page: Up/Down 1 BPM, Left/Right 5 BPM, Space start/stop.
-
+Keys on the open page: Space play/stop, Left/Right previous/next note.
 Needs: Windows, Python 3.8+ on PATH. No packages, no internet.
-Data: settings and the generated click.wav are stored in FENN_DATA_DIR.
+Data: settings.json and the generated tone.wav are stored in FENN_DATA_DIR.
+Install: copy the `instrument-tuner` folder to `%APPDATA%\Fenn\plugins\`.
 
-Install: copy the `metronome` folder to `%APPDATA%\Fenn\plugins\`.
+Very low bass notes are hard to hear on small speakers; try the Warm tone.
 
-## New in 1.20
-Odd meters 5/8 and 7/8, swing and shuffle, 3 : 2, a one-bar count-in and saved songs
-(page tabs "Beat", "Sound" and "Songs"). In 5/8 and 7/8 the tempo still counts quarter notes.
+## Real instrument tones
+Turn on "Real instrument tones" on the plugin page to hear recorded guitar, bass and violin
+(ukulele uses a nylon-string guitar). Recordings: see CREDITS.txt (CC BY 3.0).
+
+## Tune with mic
+On the plugin page choose "Tune with mic", play one string and follow the needle. It aims at the
+nearest string of the chosen tuning ("All" shows any note). The microphone is only on while you
+listen, nothing is recorded or stored, and it switches off after 3 minutes of silence.

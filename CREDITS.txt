@@ -1,0 +1,8 @@
+Instrument recordings (samples folder)
+From "tonejs-instruments" by Nicholaus P. Brosowsky and the sample authors listed there:
+https://github.com/nbrosowsky/tonejs-instruments
+License: Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/
+
+Changes made: trimmed, faded, level-matched and retuned to exact pitch; the violin notes
+were rebuilt from the overtones of the recordings so that they hold still.
+The ukulele notes come from a nylon-string guitar.
