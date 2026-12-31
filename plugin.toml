@@ -1,0 +1,9 @@
+id          = "metronome"
+name        = "Metronome"
+icon        = "metronome"
+size        = "wide"
+mode        = "live"
+run         = ["python", "main.py"]
+page_size   = [568, 330]
+description = "Metronome with tap tempo, time signatures, subdivisions, 5/8 and 7/8, swing, 3:2, count-in and saved songs."
+version     = "1.24.0"
